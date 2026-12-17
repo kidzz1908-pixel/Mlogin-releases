@@ -1,12 +1,12 @@
 # Tải Mlogin
 
-Bản mới nhất: **0.4.6**. Bấm vào đúng dòng của máy bạn là tải.
+Bản mới nhất: **0.4.7**. Bấm vào đúng dòng của máy bạn là tải.
 
 | Máy của bạn | Bấm để tải |
 |---|---|
-| **Windows** | [Tải cho Windows](https://github.com/kidzz1908-pixel/Mlogin-releases/releases/download/v0.4.6/Mlogin-Setup-0.4.6.exe) |
-| **Mac chip Apple** (M1, M2, M3, M4 — máy từ cuối 2020 trở đi) | [Tải cho Mac chip Apple](https://github.com/kidzz1908-pixel/Mlogin-releases/releases/download/v0.4.6/Mlogin-0.4.6-arm64.dmg) |
-| **Mac chip Intel** (máy cũ hơn) | [Tải cho Mac Intel](https://github.com/kidzz1908-pixel/Mlogin-releases/releases/download/v0.4.6/Mlogin-0.4.6-x64.dmg) |
+| **Windows** | [Tải cho Windows](https://github.com/kidzz1908-pixel/Mlogin-releases/releases/download/v0.4.7/Mlogin-Setup-0.4.7.exe) |
+| **Mac chip Apple** (M1, M2, M3, M4 — máy từ cuối 2020 trở đi) | [Tải cho Mac chip Apple](https://github.com/kidzz1908-pixel/Mlogin-releases/releases/download/v0.4.7/Mlogin-0.4.7-arm64.dmg) |
+| **Mac chip Intel** (máy cũ hơn) | [Tải cho Mac Intel](https://github.com/kidzz1908-pixel/Mlogin-releases/releases/download/v0.4.7/Mlogin-0.4.7-x64.dmg) |
 
 Không biết Mac của mình là loại nào: bấm quả táo góc trên trái → **Giới thiệu về máy Mac này**
 (About This Mac). Dòng **Chip** ghi "Apple M…" là chip Apple; ghi "Intel" là Intel.
